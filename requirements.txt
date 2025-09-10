@@ -1,0 +1,7 @@
+pytest
+pytest-xdist
+pytest-cov
+requests
+Faker
+allure-pytest
+pytest-html
