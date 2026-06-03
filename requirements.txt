@@ -5,3 +5,6 @@ requests
 Faker
 allure-pytest
 pytest-html
+boto3
+Pillow
+reportlab
