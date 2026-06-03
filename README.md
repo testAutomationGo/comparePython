@@ -1,4 +1,4 @@
-# comparePython — AWS S3 API Test Framework
+# Python-Test-Framework — AWS S3 API Test Framework
 
 A `pytest`-based automated test framework that exercises the **Amazon S3 API** end to end.
 It validates S3 behaviour through both the high-level **boto3** client and **raw, SigV4-signed REST
@@ -41,7 +41,7 @@ controls, encryption, multipart uploads, tagging, lifecycle rules, static websit
 ## Project layout
 
 ```
-comparePython/
+Python-Test-Framework/
 ├── pyproject.toml                 # pytest configuration & markers
 ├── requirements.txt               # Python dependencies
 ├── reports/
